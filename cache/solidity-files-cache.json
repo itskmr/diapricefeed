@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "D:\\justaname\\New folder\\contracts\\PriceFeedReader.sol": {
+      "lastModificationDate": 1759093250164,
+      "contentHash": "e909f5eddc14944716eb4ce6b60e5a42",
+      "sourceName": "contracts/PriceFeedReader.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IDIAOracle",
+        "PriceFeedReader"
+      ]
+    }
+  }
+}

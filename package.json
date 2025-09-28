@@ -1,0 +1,21 @@
+{
+  "name": "aurora-dia-pricefeed-dapp",
+  "version": "1.0.0",
+  "description": "A full-stack dApp that displays real-time cryptocurrency prices using DIA's price oracle on Aurora Testnet",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network aurora_testnet",
+    "test": "hardhat test",
+    "frontend:install": "cd frontend && npm install",
+    "frontend:build": "cd frontend && npm run build",
+    "frontend:start": "cd frontend && npm start",
+    "frontend:deploy": "cd frontend && vercel --prod"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.17.0"
+  },
+  "dependencies": {
+    "ethers": "^6.7.0"
+  }
+}
